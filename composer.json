@@ -1,0 +1,38 @@
+{
+  "name": "turbophp-org/exception-handler",
+  "description": "TurboPHP 框架异常处理库，提供统一异常捕获、日志记录和自定义处理接口，帮助应用高效管理错误与异常。",
+  "license": "Apache-2.0",
+  "keywords": [
+    "php",
+    "turbophp",
+    "framework",
+    "exception",
+    "error",
+    "handler",
+    "logging"
+  ],
+  "homepage": "https://turbophp.org",
+  "support": {
+    "issues": "https://github.com/turbophp-org/exception-handler/issues",
+    "source": "https://github.com/turbophp-org/exception-handler",
+    "docs": "https://turbophp.org/docs",
+    "pull-request": "https://github.com/turbophp-org/exception-handler/pulls"
+  },
+  "require": {
+    "php": ">=8.1",
+    "turbophp-org/logger": "^1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "TurboPHP\\ExceptionHandler\\": "src/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.0-dev"
+    }
+  }
+}
